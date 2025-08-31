@@ -1,0 +1,203 @@
+.line{
+    border: 1px solid black;
+    margin-top: 2px;
+}
+.offer{
+   
+    margin-top: 2%;
+}
+p{
+    margin-left: 30px;
+}
+h3{
+    float: right;
+    margin-right: 60px;
+    margin-top: -6%;
+    font-size: 20px;
+}
+.b1{
+    height: 600px;
+    width: 1250px;
+}
+.b1 img{
+    height: 600px;
+    width: 1250px;
+}
+.cn{
+    height: 50px;
+    width: 1250px;
+    display: flex;
+    font-size: 17px;
+}
+.cn button{
+    margin-left: 1000px;
+    border: none;
+    text-decoration: underline;
+    background-color: white;
+}
+.b2{
+    height: 600px;
+    width: 1250px;
+}
+.p1 img{
+    height: 600px;
+    width: 625px;
+}
+.p2 img{
+    height: 600px;
+    width: 625px;
+    float: right;
+    margin-top: -48.3%;
+}
+.foot{
+    height: 150px;
+    width: 1250px;
+}
+.den{
+    
+    height: 100px;
+    width: 625px;
+   margin-left: 20px;
+   margin-top: 10px;
+   font-size: 15px;
+}
+.den button{
+    float: right;
+    margin-right: 20px;
+    border: none;
+    text-decoration: underline;
+    background-color: white;
+    font-size: 15px;
+}
+.un{
+    float: right;
+     
+    height: 100px;
+    width: 580px;
+    margin-top: -100px;
+}
+.un button{
+    float: right;
+    margin-right: 20px;
+    border: none;
+    text-decoration: underline;
+    background-color: white;
+    font-size: 15px;
+}
+.section{
+    height: 50px;
+    width: 1250px;
+}
+.t1{
+margin-left: 20px;
+font-size: 20px;
+}
+.t1 button{
+    float: right;
+    margin-right: 20px;
+    border: none;
+    text-decoration: underline;
+    background-color: white;
+    font-size: 15px;
+}
+.iteam{
+    height: 250px;
+    width: 1250px;
+    display: flex;
+    align-items: center;
+
+}
+.i1{
+    height: 250px;
+    width: 312px;
+}
+.i2{
+    height: 250px;
+    width: 312px;
+}
+.i3{
+    height: 250px;
+    width: 312px;
+}
+.i4{
+    height: 250px;
+    width: 312px;
+}
+.iteam img{
+    height: 250px;
+    width: 308px;
+}
+.iteam2{
+    height: 250px;
+    width: 1250px;
+    display: flex;
+    align-items: center;
+}
+.i5{
+    height: 250px;
+    width: 312px;
+}
+.i6{
+    height: 250px;
+    width: 312px;
+}
+.i7{
+    height: 250px;
+    width: 312px;
+}
+.i8{
+    height: 250px;
+    width: 312px;
+}
+.iteam2 img{
+    height: 250px;
+    width: 308px;
+}
+.seclast{
+     height: 600px;
+    width: 1250px;
+}
+.sec1 img{
+    height: 600px;
+    width: 625px;
+}
+.sec2 img{
+    height: 600px;
+    width: 625px;
+    float: right;
+    margin-top: -48.3%;
+}
+.footer{
+    height: 100px;
+    width: 1250px;
+}
+.footer button{
+    border: none;
+    text-decoration: underline;
+    background-color: white;
+    margin-left: 10px;
+}
+.foot4{
+    height: 40px;
+    width: 200px;
+}
+.foot5{
+    float: right;
+    margin-top: -3%;
+    margin-right: 400px;
+    height: 50px;
+    width: 200px;
+}
+.foot5 button{
+    margin-left: 40px;
+}
+.main{
+    height: 200px;
+    width: 1250px;
+}
+.main h4{
+    margin-left: 20px;
+}
+.main p{
+    margin-left: 1%;
+}
